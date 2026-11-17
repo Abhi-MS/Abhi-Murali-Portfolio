@@ -165,6 +165,23 @@ document.addEventListener('DOMContentLoaded', function() {
     
     let currentSlide = 0;
     const totalSlides = document.querySelectorAll('.mobile-project-card').length;
+
+    track.querySelectorAll('[data-project-url]').forEach((card) => {
+        const openProject = () => {
+            window.open(card.dataset.projectUrl, '_blank', 'noopener,noreferrer');
+        };
+
+        card.addEventListener('click', (event) => {
+            if (event.target instanceof Element && event.target.closest('a')) return;
+            openProject();
+        });
+
+        card.addEventListener('keydown', (event) => {
+            if (event.key !== 'Enter' || (event.target instanceof Element && event.target.closest('a'))) return;
+            event.preventDefault();
+            openProject();
+        });
+    });
     
     function updateCarousel() {
         const cards = document.querySelectorAll('.mobile-project-card');
