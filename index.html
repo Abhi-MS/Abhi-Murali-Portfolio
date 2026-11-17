@@ -32,7 +32,7 @@
             <!-- Navigation Menu -->
             <ul class="nav me-auto mb-2 justify-content-start mb-md-0 hdr" id="navMenu">
               <li><a href="#featured-work" class="nav-item nav-link px-2 text-white txt">Featured Work</a></li>
-              <li><a href="#projects" class="nav-item nav-link px-2 text-white txt">Earlier projects</a></li>
+              <li><a href="#projects" class="nav-item nav-link px-2 text-white txt">Projects</a></li>
               <li><a href="#blog" class="nav-item nav-link px-2 text-white txt">Blog</a></li>
               <li><a href="#about" class="nav-item nav-link px-2 text-white txt">About</a></li>
             </ul>
@@ -55,7 +55,7 @@
         <ul class="nav">
           <li><a href="#home" class="nav-item nav-link text-white txt" onclick="closeNavMenu()">Home</a></li>
           <li><a href="#featured-work" class="nav-item nav-link text-white txt" onclick="closeNavMenu()">Featured Work</a></li>
-          <li><a href="#projects" class="nav-item nav-link text-white txt" onclick="closeNavMenu()">Earlier projects</a></li>
+          <li><a href="#projects" class="nav-item nav-link text-white txt" onclick="closeNavMenu()">Projects</a></li>
           <li><a href="#blog" class="nav-item nav-link text-white txt" onclick="closeNavMenu()">Blog</a></li>
           <li><a href="#about" class="nav-item nav-link text-white txt" onclick="closeNavMenu()">About</a></li>
         </ul>
@@ -163,16 +163,24 @@
       <!-- Projects -->
       <section id="projects">
         <br />
-        <h2 id="projectlink">EARLIER PROJECTS</h2>
+        <h2 id="projectlink">PROJECTS</h2>
         
         <div class="carousel-container">
           <div id="carouselExampleCaptions" class="carousel slide" data-bs-interval="5000">
           <div class="carousel-indicators">
-            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="LearnAI"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Reptrack"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Todo Full-Stack"></button>
           </div>
           <div class="carousel-inner">
             <div class="carousel-item active">
+              <a href="https://github.com/Abhi-MS/LearnAI" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/Abhi-MS/LearnAI/main/demo-library.png" class="d-block w-100 mb-5" alt="LearnAI learning plan, AI tutor, and quiz panel"></a>
+
+              <div class="carousel-caption d-none d-md-block bg-light p-0 w-100" style="left:0">
+                <p class="text-secondary pt-1">A multi-agent AI learning companion: a Gemini tutor adapts lessons to the learner, while two independent grading checks validate quiz progress.<br>Personalized learning, resumable topic notes, evidence-based mastery, read-only MCP server, optional Sentry error reporting</p>
+              </div>
+            </div>
+            <div class="carousel-item">
               <a href="https://abhi-ms.github.io/gymApp/"><img src="assets/Project1.png" class="d-block w-100 mb-5" alt="Reptrack"></a>
               
               <div class="carousel-caption d-none d-md-block bg-light p-0 w-100" style="left:0">
@@ -201,6 +209,28 @@
         <!-- Modern Mobile Projects Carousel (Hidden on larger screens) -->
         <div class="mobile-projects-carousel d-block d-sm-none">
           <div class="mobile-projects-track" id="mobileProjectsTrack">
+          <a href="https://github.com/Abhi-MS/LearnAI" class="mobile-project-card" target="_blank" rel="noopener noreferrer">
+            <div class="mobile-project-header">
+              <div class="mobile-project-image">
+                <img src="https://raw.githubusercontent.com/Abhi-MS/LearnAI/main/demo-library.png" alt="LearnAI learning interface" loading="lazy">
+              </div>
+              <div class="mobile-project-header-info">
+                <h3 class="mobile-project-title">LearnAI</h3>
+                <p class="mobile-project-tech">Next.js • TypeScript • Gemini • Supabase</p>
+              </div>
+              <span class="mobile-project-arrow">→</span>
+            </div>
+            <div class="mobile-project-main-image">
+              <img src="https://raw.githubusercontent.com/Abhi-MS/LearnAI/main/demo-library.png" alt="LearnAI learning plan, AI tutor, and quiz" loading="lazy">
+            </div>
+            <p class="mobile-project-description">A multi-agent AI tutor with personalized lessons, independent quiz grading, resumable notes, and evidence-based progress.</p>
+            <div class="mobile-project-features">
+              <span class="mobile-project-tag">Multi-Agent AI</span>
+              <span class="mobile-project-tag">MCP Server</span>
+              <span class="mobile-project-tag">Sentry</span>
+            </div>
+          </a>
+
           <a href="https://abhi-ms.github.io/gymApp/" class="mobile-project-card">
             <div class="mobile-project-header">
               <div class="mobile-project-image">
@@ -244,7 +274,7 @@
               <span class="mobile-project-tag">CRUD</span>
             </div>
           </a>
-          
+
           </div>
           
           <!-- Carousel Navigation -->
@@ -253,8 +283,9 @@
           
           <!-- Carousel Dots -->
           <div class="mobile-carousel-nav" id="mobileCarouselDots">
-            <button type="button" class="mobile-carousel-dot active" data-slide="0" aria-label="Show Reptrack project"></button>
-            <button type="button" class="mobile-carousel-dot" data-slide="1" aria-label="Show full-stack to-do project"></button>
+            <button type="button" class="mobile-carousel-dot active" data-slide="0" aria-label="Show LearnAI project"></button>
+            <button type="button" class="mobile-carousel-dot" data-slide="1" aria-label="Show Reptrack project"></button>
+            <button type="button" class="mobile-carousel-dot" data-slide="2" aria-label="Show full-stack to-do project"></button>
           </div>
         </div>
       </section>
@@ -296,15 +327,15 @@
                 </div>
                 <div class="skill-group">
                   <h4>Backend and APIs</h4>
-                  <p>Node.js, Express, GraphQL, REST, FastMCP/MCP</p>
+                  <p>Node.js, Express, GraphQL, REST, MCP server development</p>
                 </div>
                 <div class="skill-group">
                   <h4>Data</h4>
-                  <p>PostgreSQL, SQL, schema design, query optimization</p>
+                  <p>PostgreSQL, Supabase, SQL, schema design, query optimization</p>
                 </div>
                 <div class="skill-group">
                   <h4>Cloud and tooling</h4>
-                  <p>Azure (Blob Storage, RBAC, DevOps), Docker, Datadog, Axiom, Git</p>
+                  <p>Azure (Blob Storage, RBAC, DevOps), Sentry, Docker, Datadog, Axiom, Git</p>
                 </div>
                 <div class="skill-group">
                   <h4>Testing</h4>
@@ -312,7 +343,7 @@
                 </div>
                 <div class="skill-group">
                   <h4>AI tools</h4>
-                  <p>FastMCP/MCP, AI service integration, Claude Code, GitHub Copilot</p>
+                  <p>Gemini API, multi-agent AI workflows, AI tutoring, quiz generation and independent grading, Claude Code, GitHub Copilot</p>
                 </div>
               </div>
             </div>
