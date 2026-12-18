@@ -4,8 +4,33 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abhi Murali | Full-Stack Software Engineer</title>
-    <meta name="description" content="Abhi Murali is a full-stack software engineer building TypeScript, React/Next.js, Python, and production AI services.">
+    <title>Abhirami Muraleedharan | Full-Stack Software Engineer</title>
+    <meta name="description" content="Abhirami Muraleedharan builds full-stack web applications and AI services with TypeScript, React, Next.js, and Python, focusing on performance, reliability, and request monitoring.">
+    <meta name="author" content="Abhirami Muraleedharan">
+    <link rel="canonical" href="https://abhi-ms.github.io/Abhi-Murali-Portfolio/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Abhirami Muraleedharan">
+    <meta property="og:title" content="Abhirami Muraleedharan | Full-Stack Software Engineer">
+    <meta property="og:description" content="Full-stack web applications and AI services, with a focus on performance, reliability, and request monitoring.">
+    <meta property="og:url" content="https://abhi-ms.github.io/Abhi-Murali-Portfolio/">
+    <meta property="og:locale" content="en_CA">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Abhirami Muraleedharan | Full-Stack Software Engineer">
+    <meta name="twitter:description" content="Full-stack web applications and AI services, with a focus on performance, reliability, and request monitoring.">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Abhirami Muraleedharan",
+        "url": "https://abhi-ms.github.io/Abhi-Murali-Portfolio/",
+        "jobTitle": "Full-Stack Software Engineer",
+        "sameAs": [
+          "https://www.linkedin.com/in/abhimurali/",
+          "https://github.com/Abhi-MS",
+          "https://abhimurali.hashnode.dev/"
+        ]
+      }
+    </script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-KK94CHFLLe+nY2dmCWGMq91rCGa5gtU4mk92HdvYe+M/SXH301p5ILy+dN9+nJOZ" crossorigin="anonymous">
     <link rel="stylesheet" href="./style.css"/>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,7 +56,6 @@
             
             <!-- Navigation Menu -->
             <ul class="nav me-auto mb-2 justify-content-start mb-md-0 hdr" id="navMenu">
-              <li><a href="#featured-work" class="nav-item nav-link px-2 text-white txt">Featured Work</a></li>
               <li><a href="#projects" class="nav-item nav-link px-2 text-white txt">Projects</a></li>
               <li><a href="#blog" class="nav-item nav-link px-2 text-white txt">Blog</a></li>
               <li><a href="#about" class="nav-item nav-link px-2 text-white txt">About</a></li>
@@ -54,7 +78,6 @@
         </button>
         <ul class="nav">
           <li><a href="#home" class="nav-item nav-link text-white txt" onclick="closeNavMenu()">Home</a></li>
-          <li><a href="#featured-work" class="nav-item nav-link text-white txt" onclick="closeNavMenu()">Featured Work</a></li>
           <li><a href="#projects" class="nav-item nav-link text-white txt" onclick="closeNavMenu()">Projects</a></li>
           <li><a href="#blog" class="nav-item nav-link text-white txt" onclick="closeNavMenu()">Blog</a></li>
           <li><a href="#about" class="nav-item nav-link text-white txt" onclick="closeNavMenu()">About</a></li>
@@ -89,11 +112,11 @@
     <div class="row align-items-center g-5 py-3">
       <!-- Text + Buttons (2 parts) -->
       <div class="col-lg-8 col-md-7">
-        <h1 class="display-5 lh-1 mb-3">Abhi Murali</h1>
+        <h1 class="display-5 lh-1 mb-3">Abhirami Muraleedharan</h1>
         <p class="hero-title-line">Full-Stack Software Engineer · TypeScript, React/Next.js, Python</p>
-        <p class="hero-sub-line">Production AI services · Google Summer of Code 2025 · Open source contributor</p>
+        <p class="hero-sub-line">Production web and AI services · Performance and reliability · Open-source contributor</p>
         <p class="lead para">
-          I build fast, well-tested web applications and AI-backed services. I've migrated a 1M+ user page to Next.js, cut end-to-end latency 70% on a production FastMCP service, and led a legacy-to-Next.js rewrite for an open-source network monitoring tool with 96% test coverage. Before software, I trained as a civil engineer (M.Eng., Queen's University), so I care about systems that hold up under load.
+          I build fast, well-tested web applications and AI services. I make it easier to follow a request through an application and find slowdowns. I've improved a page used by 1M+ people, cut response time by 70% on an AI service, and modernized an open-source network monitoring tool whose test coverage reached 96%. My civil engineering background (M.Eng., Queen's University) taught me to build systems that hold up under load.
         </p>
 
         <div class="hero-buttons">
@@ -114,51 +137,11 @@
 
       <!-- Photo (1 part) -->
       <div class="col-lg-4 col-md-5 col-10 mx-auto photodiv d-none d-sm-block">
-        <img src="./assets/abhi.jpg" class="mx-lg-auto img-fluid photo mt-0" alt="Abhi photo" loading="lazy">
+        <img src="./assets/abhi.jpg" class="mx-lg-auto img-fluid photo mt-0" alt="Abhirami Muraleedharan" loading="lazy">
       </div>
     </div>
   </div>
 </section>
-
-      <!-- Featured Work -->
-      <section id="featured-work" class="featured-work-section">
-        <div class="container">
-          <h2>FEATURED WORK</h2>
-          <ul class="featured-work-list">
-            <li class="featured-work-item">
-              <h3>SwitchMap-NG: Flask to Next.js/GraphQL</h3>
-              <ul class="featured-details">
-                <li><strong>Context:</strong> Google Summer of Code 2025 with The Palisadoes Foundation; modernized a network monitoring interface.</li>
-                <li><strong>Delivery:</strong> Replaced the Flask UI with Next.js/GraphQL; built lazy-loaded topology visualizations, analytics dashboards, and secure configuration with SNMP v3 support.</li>
-                <li><strong>Stack:</strong> Next.js, React, GraphQL, Tailwind, Vitest, React Testing Library.</li>
-                <li><strong>Results:</strong> Bundle cut by 501 KB via route-based code splitting · LCP 1.7s, FCP 0.2s · test coverage raised to 96%.</li>
-              </ul>
-              <p class="featured-links">
-                <a href="https://github.com/PalisadoesFoundation/switchmap-ng/discussions/324" target="_blank" rel="noopener noreferrer">Read the final report</a>
-              </p>
-            </li>
-            <li class="featured-work-item">
-              <h3>High-traffic content page migration</h3>
-              <ul class="featured-details">
-                <li><strong>Context:</strong> Migrated a content page serving more than 1M users from React/Redux to Next.js.</li>
-                <li><strong>Delivery:</strong> Used server-side rendering and code splitting; added Google Analytics with 7+ engagement events and a real-time chat feature.</li>
-                <li><strong>Stack:</strong> React/Redux to Next.js, SSR, code splitting.</li>
-                <li><strong>Results:</strong> Lighthouse Performance +70% · LCP -57% · TBT -82%.</li>
-              </ul>
-            </li>
-            <li class="featured-work-item">
-              <h3>Production FastMCP AI service</h3>
-              <ul class="featured-details">
-                <li><strong>Context:</strong> Improved response handling in a production AI service.</li>
-                <li><strong>Contribution:</strong> Implemented response streaming and moved connection initialization outside the tool-calling block.</li>
-                <li><strong>Stack:</strong> Python, FastMCP, async/streaming.</li>
-                <li><strong>Results:</strong> End-to-end latency -70%.</li>
-              </ul>
-              <!-- TODO: one sentence on the bottleneck and how I found it -->
-            </li>
-          </ul>
-        </div>
-      </section>
 
       <!-- Projects -->
       <section id="projects">
@@ -170,14 +153,17 @@
           <div class="carousel-indicators">
             <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="LearnAI"></button>
             <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Reptrack"></button>
-            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Todo Full-Stack"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="SwitchMap-NG"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Distributed tracing"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4" aria-label="High-traffic content page migration"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="5" aria-label="Production FastMCP AI service"></button>
           </div>
           <div class="carousel-inner">
             <div class="carousel-item active">
               <a href="https://learn-ai-silk.vercel.app/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/Abhi-MS/LearnAI/main/demo-library.png" class="d-block w-100 mb-5" alt="LearnAI learning plan, AI tutor, and quiz panel"></a>
 
-              <div class="carousel-caption d-none d-md-block bg-light p-0 w-100" style="left:0">
-                <p class="text-secondary pt-1">An AI learning companion that personalizes tutoring and uses two independent Gemini grading passes to validate quiz-based progress. Features resumable topic notes, a read-only MCP server, and optional Sentry error reporting. <a href="https://github.com/Abhi-MS/LearnAI" target="_blank" rel="noopener noreferrer">View source on GitHub</a></p>
+              <div class="carousel-caption d-none d-md-block bg-light p-0 w-100 project-feature-caption" style="left:0">
+                <p class="text-secondary pt-1">An AI tutor with resumable notes and quiz-based progress. It checks answers in multiple stages, supports on-device and cloud AI, and includes a read-only assistant integration, protected access, input validation, 150+ tests, and automated checks. <a href="https://github.com/Abhi-MS/LearnAI" target="_blank" rel="noopener noreferrer">View source</a></p>
               </div>
             </div>
             <div class="carousel-item">
@@ -188,10 +174,36 @@
               </div>
             </div>
             <div class="carousel-item">
-              <a href="https://todoappforeveryday.onrender.com/"><img src="assets/Project3.png" class="d-block w-100 mb-5" alt="To do list app"></a>
-              
-              <div class="carousel-caption d-none d-md-block bg-light p-0 w-100" style="left:0">
-                <p class="text-secondary pt-1">A full stack to do list app where you can add items and delete. <br> Node.js, Express.js, EJS, MongoDB, Mongoose, Bootstrap</p>
+              <img src="assets/Switchmap.png" class="d-block w-100 mb-5" alt="SwitchMap-NG network monitoring interface">
+              <div class="carousel-caption d-none d-md-block bg-light p-0 w-100 project-feature-caption" style="left:0">
+                <p><strong>SwitchMap-NG</strong><br>Contributed with The Palisadoes Foundation during Summer of Code 2025. Replaced its legacy interface with a modern web app, interactive network maps, historical reports, and more secure device setup. Reduced downloads by 501 KB; page content appears in 0.2s, main content in 1.7s; test coverage reached 96%. <a href="https://github.com/PalisadoesFoundation/switchmap-ng/discussions/324" target="_blank" rel="noopener noreferrer">Read the final report</a></p>
+              </div>
+            </div>
+            <div class="carousel-item project-description-slide">
+              <div class="project-description-panel">
+                <h3>Following requests across an application</h3>
+                <p>Made it possible to follow a request from a user's browser through servers, message queues, background jobs, and AI tools—seven parts in all—so teams can see where delays happen.</p>
+              </div>
+              <div class="carousel-caption d-none d-md-block bg-light p-0 w-100 project-feature-caption" style="left:0">
+                <p>One clear timeline follows each request from the browser through the work happening behind the scenes.</p>
+              </div>
+            </div>
+            <div class="carousel-item project-description-slide">
+              <div class="project-description-panel">
+                <h3>Making a high-traffic page faster</h3>
+                <p>Improved a page used by more than 1M people by moving to faster page rendering and loading code only when needed. Added web analytics for 7+ user actions and real-time chat.</p>
+              </div>
+              <div class="carousel-caption d-none d-md-block bg-light p-0 w-100 project-feature-caption" style="left:0">
+                <p><strong>Results:</strong> Performance score +70% · Main content loaded 57% faster · Page blocking reduced 82%.</p>
+              </div>
+            </div>
+            <div class="carousel-item project-description-slide">
+              <div class="project-description-panel">
+                <h3>Speeding up an AI service</h3>
+                <p>Cut response time by 70% by keeping the AI connection ready and sending answers to the interface as they were generated, with consistent handling from server to screen.</p>
+              </div>
+              <div class="carousel-caption d-none d-md-block bg-light p-0 w-100 project-feature-caption" style="left:0">
+                <p><strong>Result:</strong> 70% faster responses from the service to the user.</p>
               </div>
             </div>
           </div>
@@ -207,7 +219,7 @@
         </div>
         
         <!-- Modern Mobile Projects Carousel (Hidden on larger screens) -->
-        <div class="mobile-projects-carousel d-block d-sm-none">
+        <div class="mobile-projects-carousel">
           <div class="mobile-projects-track" id="mobileProjectsTrack">
           <div class="mobile-project-card learnai-project-card" role="link" tabindex="0" aria-label="Open LearnAI live demo" data-project-url="https://learn-ai-silk.vercel.app/">
             <div class="mobile-project-header">
@@ -223,10 +235,10 @@
             <div class="mobile-project-main-image">
               <img src="https://raw.githubusercontent.com/Abhi-MS/LearnAI/main/demo-library.png" alt="LearnAI learning plan, AI tutor, and quiz" loading="lazy">
             </div>
-            <p class="mobile-project-description">An AI learning companion that personalizes tutoring and uses two independent Gemini grading passes to validate quiz-based progress. Features resumable topic notes, a read-only MCP server, and optional Sentry error reporting. <a href="https://github.com/Abhi-MS/LearnAI" target="_blank" rel="noopener noreferrer">View source on GitHub</a></p>
+            <p class="mobile-project-description">An AI tutor with resumable notes and quiz-based progress. It checks answers in multiple stages, supports on-device and cloud AI, and includes a read-only assistant integration, protected access, input validation, 150+ tests, and automated checks. <a href="https://github.com/Abhi-MS/LearnAI" target="_blank" rel="noopener noreferrer">View source</a></p>
             <div class="mobile-project-features">
               <span class="mobile-project-tag">Multi-Agent AI</span>
-              <span class="mobile-project-tag">MCP Server</span>
+              <span class="mobile-project-tag">Assistant Integration</span>
               <span class="mobile-project-tag">Sentry</span>
             </div>
           </div>
@@ -253,28 +265,54 @@
             </div>
           </a>
           
-          <a href="https://todoappforeveryday.onrender.com/" class="mobile-project-card">
+          <div class="mobile-project-card selected-work-project-card">
             <div class="mobile-project-header">
-              <div class="mobile-project-image">
-                <img src="assets/Project3.png" alt="Todo Full-Stack App" loading="lazy">
-              </div>
               <div class="mobile-project-header-info">
-                <h3 class="mobile-project-title">Todo Full-Stack</h3>
-                <p class="mobile-project-tech">Node.js • MongoDB • Express.js • EJS</p>
+                <h3 class="mobile-project-title">SwitchMap-NG</h3>
+                <p class="mobile-project-tech">Next.js • React • GraphQL • Tailwind</p>
               </div>
-              <span class="mobile-project-arrow">→</span>
             </div>
             <div class="mobile-project-main-image">
-              <img src="assets/Project3.png" alt="Todo App Dashboard" loading="lazy">
+              <img src="assets/Switchmap.png" alt="SwitchMap-NG network monitoring interface" loading="lazy">
             </div>
-            <p class="mobile-project-description">A full-stack todo application with user authentication and data persistence.</p>
-            <div class="mobile-project-features">
-              <span class="mobile-project-tag">Full-Stack</span>
-              <span class="mobile-project-tag">Database</span>
-              <span class="mobile-project-tag">CRUD</span>
-            </div>
-          </a>
+            <p class="mobile-project-description selected-work-description">Contributed with The Palisadoes Foundation during Summer of Code 2025. Replaced a legacy network-monitoring interface with a modern web app, interactive network maps, historical reports, and more secure device setup. Reduced downloads by 501 KB; page content appears in 0.2s, main content in 1.7s; test coverage reached 96%. <a href="https://github.com/PalisadoesFoundation/switchmap-ng/discussions/324" target="_blank" rel="noopener noreferrer">Read the final report</a></p>
+          </div>
 
+          <div class="mobile-project-card selected-work-project-card">
+            <div class="mobile-project-header">
+              <div class="mobile-project-header-info">
+                <h3 class="mobile-project-title">Following requests across an application</h3>
+                <p class="mobile-project-tech">Browser • Servers • Background jobs</p>
+              </div>
+            </div>
+            <div class="mobile-project-main-image project-description-panel mobile-project-text-panel">
+              <p>Follow a request from a user's browser through servers, message queues, background jobs, and AI tools—seven parts in all—to see where delays happen.</p>
+            </div>
+          </div>
+
+          <div class="mobile-project-card selected-work-project-card">
+            <div class="mobile-project-header">
+              <div class="mobile-project-header-info">
+                <h3 class="mobile-project-title">Making a high-traffic page faster</h3>
+                <p class="mobile-project-tech">Page speed • 1M+ users</p>
+              </div>
+            </div>
+            <div class="mobile-project-main-image project-description-panel mobile-project-text-panel">
+              <p>Improved a page used by 1M+ people through faster rendering and loading code only when needed. Added web analytics for 7+ user actions and real-time chat. Performance score +70%; main content loaded 57% faster; page blocking reduced 82%.</p>
+            </div>
+          </div>
+
+          <div class="mobile-project-card selected-work-project-card">
+            <div class="mobile-project-header">
+              <div class="mobile-project-header-info">
+                <h3 class="mobile-project-title">Speeding up an AI service</h3>
+                <p class="mobile-project-tech">Python • AI services • Live responses</p>
+              </div>
+            </div>
+            <div class="mobile-project-main-image project-description-panel mobile-project-text-panel">
+              <p>Cut response time by 70% by keeping the AI connection ready and sending answers to the interface as they were generated, with consistent handling from server to screen.</p>
+            </div>
+          </div>
           </div>
           
           <!-- Carousel Navigation -->
@@ -285,7 +323,10 @@
           <div class="mobile-carousel-nav" id="mobileCarouselDots">
             <button type="button" class="mobile-carousel-dot active" data-slide="0" aria-label="Show LearnAI project"></button>
             <button type="button" class="mobile-carousel-dot" data-slide="1" aria-label="Show Reptrack project"></button>
-            <button type="button" class="mobile-carousel-dot" data-slide="2" aria-label="Show full-stack to-do project"></button>
+            <button type="button" class="mobile-carousel-dot" data-slide="2" aria-label="Show SwitchMap-NG project"></button>
+            <button type="button" class="mobile-carousel-dot" data-slide="3" aria-label="Show distributed tracing project"></button>
+            <button type="button" class="mobile-carousel-dot" data-slide="4" aria-label="Show high-traffic content page migration"></button>
+            <button type="button" class="mobile-carousel-dot" data-slide="5" aria-label="Show production FastMCP AI service"></button>
           </div>
         </div>
       </section>
@@ -315,19 +356,26 @@
             <h2>About Me</h2>
 
             <p class="text-center">
-              Day to day I work in TypeScript, React/Next.js, and Python, with PostgreSQL, Node.js, and Azure behind them. I test what I ship (Jest, Vitest, Playwright), and I've integrated real-time video, chat, and analytics into live products.
+              I'm a software developer working in TypeScript, React/Next.js, Python, PostgreSQL, Node.js, and cloud services.
+            </p>
+            <p class="text-center">
+              I focus on making systems faster, more reliable, and easier to understand. I made it possible to follow requests across seven parts of an application and see where delays occur. I've also built compliance workflows across two databases with 10 tools to manage records and rules, plus role-based permissions; shipped a documentation site scoring 91–100 across site-quality measures; and integrated video, real-time messaging, and analytics into a production platform.
             </p>
 
             <div class="skills-section">
               <h3>Skills</h3>
               <div class="skills-groups">
                 <div class="skill-group">
+                  <h4>Languages</h4>
+                  <p>TypeScript, Python, JavaScript, SQL</p>
+                </div>
+                <div class="skill-group">
                   <h4>Frontend</h4>
-                  <p>React, Next.js, Angular, Tailwind CSS, RxJS</p>
+                  <p>React, Next.js, Angular, Remix, Tailwind CSS, RxJS</p>
                 </div>
                 <div class="skill-group">
                   <h4>Backend and APIs</h4>
-                  <p>Node.js, Express, GraphQL, REST, MCP server development</p>
+                  <p>Node.js, Express, GraphQL, REST, OpenAPI, microservices, MCP server development</p>
                 </div>
                 <div class="skill-group">
                   <h4>Data</h4>
@@ -335,7 +383,11 @@
                 </div>
                 <div class="skill-group">
                   <h4>Cloud and tooling</h4>
-                  <p>Azure (Blob Storage, RBAC, DevOps), Sentry, Docker, Datadog, Axiom, Git</p>
+                  <p>GCP, Azure (Blob Storage, RBAC, DevOps), Docker, Git</p>
+                </div>
+                <div class="skill-group">
+                  <h4>Reliability and monitoring</h4>
+                  <p>Request tracking across services, OpenTelemetry, error reporting, service monitoring</p>
                 </div>
                 <div class="skill-group">
                   <h4>Testing</h4>
@@ -343,7 +395,7 @@
                 </div>
                 <div class="skill-group">
                   <h4>AI tools</h4>
-                  <p>Gemini API, multi-agent AI workflows, AI tutoring, quiz generation and independent grading, Claude Code, GitHub Copilot</p>
+                  <p>Gemini API, Firebase AI Logic, multi-agent AI workflows, AI tutoring, quiz generation and grading, Claude Code, GitHub Copilot</p>
                 </div>
               </div>
             </div>
@@ -396,8 +448,11 @@
             </div>
             
             <div class="availability-status">
-              <div class="status-indicator"></div>
-              <span>Open to full-time software developer roles.</span>
+              <span class="status-indicator" aria-hidden="true"></span>
+              <div class="availability-copy">
+                <span class="availability-label">Open to opportunities</span>
+                <span class="availability-types">Full-time · Contract · Temporary · Part-time · Freelance</span>
+              </div>
             </div>
           </div>
           
@@ -454,7 +509,7 @@
             <li class="nav-item"><a href="https://www.linkedin.com/in/abhimurali/" class="nav-link px-2 text-body-dark" target="_blank" rel="noopener noreferrer">Linkedin</a></li>
             <li class="nav-item"><a href="#about" class="nav-link px-2 text-body-dark">About</a></li>
           </ul> -->
-          <p class="text-center text-body-secondary">© 2026 Abhi Murali</p>
+          <p class="text-center text-body-secondary">© 2026 Abhirami Muraleedharan</p>
         </footer>
       </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ENjdO4Dr2bkBIFxQpeoTz1HIcje39Wm4jDKdf19U8gI4ddQ3GYNS7NTKfAdVQSZe" crossorigin="anonymous"></script>

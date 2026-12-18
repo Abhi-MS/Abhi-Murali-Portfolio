@@ -164,7 +164,9 @@ document.addEventListener('DOMContentLoaded', function() {
     if (!track || !prevBtn || !nextBtn) return;
     
     let currentSlide = 0;
-    const totalSlides = document.querySelectorAll('.mobile-project-card').length;
+    const cards = track.querySelectorAll('.mobile-project-card');
+    const totalSlides = cards.length;
+    const container = track.closest('.mobile-projects-carousel');
 
     track.querySelectorAll('[data-project-url]').forEach((card) => {
         const openProject = () => {
@@ -184,36 +186,34 @@ document.addEventListener('DOMContentLoaded', function() {
     });
     
     function updateCarousel() {
-        const cards = document.querySelectorAll('.mobile-project-card');
         if (cards.length === 0) return;
         
-        const container = document.querySelector('.mobile-projects-carousel');
         const containerWidth = container.offsetWidth;
         const cardElement = cards[0];
         const cardWidth = cardElement.offsetWidth;
-        const cardMargin = 20; // margin on each side
-        const totalCardWidth = cardWidth + (cardMargin * 2);
+        const cardStyles = window.getComputedStyle(cardElement);
+        const marginLeft = parseFloat(cardStyles.marginLeft);
+        const marginRight = parseFloat(cardStyles.marginRight);
+        const totalCardWidth = cardWidth + marginLeft + marginRight;
         
-        // Simple centering: offset to center first card, then move by slide amount
-        const centerOffset = (containerWidth - cardWidth) / 2 - cardMargin;
+        const centerOffset = (containerWidth - cardWidth) / 2 - marginLeft;
         const translateX = centerOffset - (currentSlide * totalCardWidth);
-        
-        console.log('Container width:', containerWidth);
-        console.log('Card width:', cardWidth);
-        console.log('Center offset:', centerOffset);
-        console.log('Current slide:', currentSlide);
-        console.log('Translate X:', translateX);
         
         track.style.transform = `translateX(${translateX}px)`;
         
         // Update dots
         dots.forEach((dot, index) => {
-            dot.classList.toggle('active', index === currentSlide);
+            const isActive = index === currentSlide;
+            dot.classList.toggle('active', isActive);
+            if (isActive) {
+                dot.setAttribute('aria-current', 'true');
+            } else {
+                dot.removeAttribute('aria-current');
+            }
         });
         
-        // Update button states
-        prevBtn.style.opacity = currentSlide === 0 ? '0.5' : '1';
-        nextBtn.style.opacity = currentSlide === totalSlides - 1 ? '0.5' : '1';
+        prevBtn.disabled = currentSlide === 0;
+        nextBtn.disabled = currentSlide === totalSlides - 1;
     }
     
     function nextSlide() {
@@ -245,67 +245,42 @@ document.addEventListener('DOMContentLoaded', function() {
         dot.addEventListener('click', () => goToSlide(index));
     });
     
-    // Touch/swipe support
-    let startX = 0;
-    let isDragging = false;
+    let startX = null;
+    let startY = null;
     
-    track.addEventListener('touchstart', (e) => {
-        startX = e.touches[0].clientX;
-        isDragging = true;
-    });
-    
-    track.addEventListener('touchmove', (e) => {
-        if (!isDragging) return;
-        e.preventDefault();
-    });
-    
-    track.addEventListener('touchend', (e) => {
-        if (!isDragging) return;
-        isDragging = false;
-        
-        const endX = e.changedTouches[0].clientX;
+    track.addEventListener('touchstart', (event) => {
+        startX = event.changedTouches[0].clientX;
+        startY = event.changedTouches[0].clientY;
+    }, { passive: true });
+
+    track.addEventListener('touchend', (event) => {
+        if (startX === null || startY === null) return;
+        const endX = event.changedTouches[0].clientX;
+        const endY = event.changedTouches[0].clientY;
         const diff = startX - endX;
-        
-        if (Math.abs(diff) > 50) {
-            if (diff > 0) {
-                nextSlide();
-            } else {
-                prevSlide();
-            }
+        const verticalDiff = startY - endY;
+        startX = null;
+        startY = null;
+
+        if (Math.abs(diff) < 50 || Math.abs(diff) < Math.abs(verticalDiff)) return;
+        if (diff > 0) {
+            nextSlide();
+        } else {
+            prevSlide();
         }
-    });
-    
-    // Auto-play (optional)
-    let autoPlayInterval;
-    
-    function startAutoPlay() {
-        autoPlayInterval = setInterval(() => {
-            if (currentSlide === totalSlides - 1) {
-                currentSlide = 0;
-            } else {
-                currentSlide++;
-            }
-            updateCarousel();
-        }, 4000);
-    }
-    
-    function stopAutoPlay() {
-        clearInterval(autoPlayInterval);
-    }
-    
-    // Start auto-play
-    startAutoPlay();
-    
-    // Pause on hover/touch
-    track.addEventListener('mouseenter', stopAutoPlay);
-    track.addEventListener('mouseleave', startAutoPlay);
-    track.addEventListener('touchstart', stopAutoPlay);
+    }, { passive: true });
     
     // Handle window resize
+    let resizeFrame;
     window.addEventListener('resize', () => {
-        setTimeout(updateCarousel, 50);
+        window.cancelAnimationFrame(resizeFrame);
+        resizeFrame = window.requestAnimationFrame(updateCarousel);
     });
     
+    if ('ResizeObserver' in window) {
+        new ResizeObserver(updateCarousel).observe(container);
+    }
+
     // Initialize with small delay to ensure DOM is ready
     setTimeout(updateCarousel, 100);
 });
@@ -322,12 +297,16 @@ document.addEventListener('DOMContentLoaded', function() {
 
     const fallbackPosts = [
         {
-            title: 'GSoC 2025: Building a Modern Network Monitoring Interface with SwitchMap-NG',
-            url: 'https://abhimurali.hashnode.dev/gsoc-2025-building-a-modern-network-monitoring-interface-with-switchmap-ng'
+            title: 'AI Is Changing Software Development. Observability Needs to Keep Up.',
+            url: 'https://abhimurali.hashnode.dev/ai-is-changing-software-development-observability-needs-to-keep-up'
         },
         {
             title: 'Optimizing Metrics Pipelines: From Database Design to Frontend Performance',
             url: 'https://abhimurali.hashnode.dev/from-database-design-to-frontend-performance'
+        },
+        {
+            title: 'GSoC 2025: Building a Modern Network Monitoring Interface with SwitchMap-NG',
+            url: 'https://abhimurali.hashnode.dev/gsoc-2025-building-a-modern-network-monitoring-interface-with-switchmap-ng'
         },
         {
             title: 'Breathing New Life into a Legacy UI with Next.js 15 & Tailwind CSS v4',
